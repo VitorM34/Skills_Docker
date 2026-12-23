@@ -71,6 +71,10 @@ Tabela da doc: carrega imagem automaticamente só no `docker` (no `cloud`, condi
 
 `--platform`, `--push`, `--load`, `--target`, `--pull`, `--no-cache`, `--no-cache-filter`, `--build-arg`, `--cache-from`, `--cache-to`, `--secret`, `--ssh`, `--progress` (`auto`, `plain`, `tty`, `quiet`, `none`, `rawjson`), `--provenance`, `--sbom`, `--check`. Criar builder: `docker buildx create` com `--name`, `--driver`, `--driver-opt`, `--platform`, `--append`, `--bootstrap`, `--use`.
 
+## Veja também
+
+Para declarar builds multi-plataforma em arquivo (`platforms`, matrix, `bin-cross`), skill `docker-bake`.
+
 ## O que a doc não diz
 
 - Quanto mais lento o QEMU fica em números.
