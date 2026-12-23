@@ -38,6 +38,10 @@ Esta skill **não tem regras próprias de comando**. Ela decide quais skills apl
 | segurança, rootless, capabilities, TLS do daemon | `docker-security-hardening` |
 | segredos de build e runtime | `docker-secrets-management` |
 | scan, SBOM, imagens confiáveis, Scout | `docker-supply-chain` (DCT está sendo aposentado; ver a skill) |
+| Bake, `docker-bake.hcl`, vários builds de uma vez, matrix de builds | `docker-bake` |
+| lint do Dockerfile, `docker build --check`, regras de build checks | `docker-build-checks` |
+| Docker Hub: repositório, tags imutáveis, webhooks, acesso, limites, espelho do Hub | `docker-hub` |
+| Docker Hardened Images, `dhi.io`, imagem hardened, distroless, `docker dhi` | `docker-hardened-images` |
 | logs, rotação de logs | `docker-logging` |
 | healthcheck, restart policy, ordem de subida | `docker-healthchecks` |
 | métricas, stats, eventos, Prometheus | `docker-monitoring` (a doc não cobre dashboards nem alertas; diga isso) |
