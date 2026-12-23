@@ -95,6 +95,8 @@ cat ~/my_password.txt | docker login --username foo --password-stdin
 
 ### Limites de pull do Docker Hub
 
+Para atribuição de pulls, abuse limit, espelho e demais recursos do Hub, veja a skill `docker-hub`.
+
 Da página https://docs.docker.com/docker-hub/usage/ (sujeito a uso justo; confira, pois os valores podem mudar):
 
 | Tipo de usuário | Pulls por 6 horas |
