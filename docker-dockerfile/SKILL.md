@@ -75,6 +75,11 @@ RUN --mount=type=bind,source=requirements.txt,target=/tmp/requirements.txt \
 - **VOLUME**: use para áreas de dados, configuração e partes mutáveis da imagem.
 - **Segredos**: `ARG`/`ENV` não servem (aparecem em `docker history`/na imagem). Use `RUN --mount=type=secret`.
 
+## Veja também
+
+- Lint do Dockerfile antes de construir: skill `docker-build-checks` (`docker build --check`).
+- Vários builds descritos em arquivo: skill `docker-bake`.
+
 ## O que a doc não diz
 
 - Receitas de Dockerfile por linguagem (Python, Java etc.): não há um conjunto oficial acessível. Para Node.js há um tutorial em https://docs.docker.com/learn/content/write-your-first-dockerfile/ (não usado como fonte aqui).
