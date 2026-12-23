@@ -100,6 +100,11 @@ Builder: `platforms: linux/amd64,linux/arm64` distribui cada plataforma num runn
 
 Para um pipeline completo com SBOM, gate do Scout e assinatura Cosign keyless, há o tutorial https://docs.docker.com/learn/content/build-a-trusted-delivery-pipeline/ (ver `docker-supply-chain`).
 
+## Veja também
+
+- `docker-bake`: workflow reutilizável `bake.yml` (um target por chamada) e overrides com `set` e `vars`.
+- `docker-build-checks`: `docker/build-push-action` 6.6.0+ e `docker/bake-action` 5.6.0+ suportam as checks; no GitHub Actions as violações aparecem no diff do pull request.
+
 ## O que a doc não diz
 
 - Pipeline de **deploy** depois do push (SSH, Swarm, nuvem): não está nas páginas de CI lidas; ver `docker-deploy-single-host`.
