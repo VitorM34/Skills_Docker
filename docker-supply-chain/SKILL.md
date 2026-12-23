@@ -9,7 +9,7 @@ Fontes (conferido no texto): https://docs.docker.com/build/building/best-practic
 
 ## 1. Escolha da imagem base (doc)
 
-- Use imagens de fonte confiável: **Docker Official Images** (curadas, documentadas, atualizadas com regularidade), **Verified Publisher** e **Docker-Sponsored Open Source**. A página de trusted content cita também **Docker Hardened Images (DHI)**.
+- Use imagens de fonte confiável: **Docker Official Images** (curadas, documentadas, atualizadas com regularidade), **Verified Publisher** e **Docker-Sponsored Open Source**. A página de trusted content cita também **Docker Hardened Images (DHI)**. Detalhes de uso, migração e verificação: skill `docker-hardened-images`.
 - **DHI**: imagens mínimas mantidas pela Docker, com SBOM verificável, proveniência SLSA Build L3, execução como não-root por padrão e variantes distroless. A edição Community é gratuita (Apache 2.0); SLA de correção de CVE crítica em < 7 dias, variantes FIPS/STIG e customizações são das assinaturas Select/Enterprise. Preços: a doc remete à página de comparação, não consultada.
 - Imagens menores reduzem o número de vulnerabilidades introduzidas por dependências (ver `docker-base-images`, `docker-image-size`).
 
