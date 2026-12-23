@@ -48,4 +48,4 @@ O processo depende da distribuição; há scripts de exemplo em `contrib` do rep
 
 - Comparação entre Alpine, slim e distroless; a doc consultada não cita `distroless` nem imagens `-slim` como recomendação.
 - Quando preferir uma base a outra por linguagem.
-- Imagens Docker Hardened (existem páginas próprias na doc, não lidas para esta skill).
+- Imagens Docker Hardened (DHI): ver a skill `docker-hardened-images`.
